@@ -17,4 +17,7 @@ Con GitHub Pages activado (Settings → Pages → rama `main`, carpeta raíz), l
 5. Así trabaja un agente, paso a paso
 6. Cosas que puedes delegar
 7. Tú sigues al mando: límites y control
-8. Cierre: ¿qué le delegarías a tu agente?
+8. ¿Qué le delegarías a tu agente?
+9. Práctica: primero, la demo (con capturas recreadas, sin depender de la web de Muse)
+10. Tu turno: diseña tu encargo (ejercicio en parejas, con plantilla)
+11. Puesta en común: qué respondería un chatbot, qué entregaría un agente y qué aprobarían los estudiantes
